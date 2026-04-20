@@ -1,0 +1,10 @@
+{
+    "_comment": "user rating 1~5, 1 is dislike, 5 is like",
+    "user_preference": [
+        {
+            "user_id": 1,
+            "game_id": "Game Title",
+            "user_rating": 1
+        }
+    ]
+}
